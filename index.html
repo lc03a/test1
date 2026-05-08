@@ -1,1 +1,160 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة إعلانات أمان | Aman's Billboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-color: #38bdf8; /* أزرق سماوي للإعلانات */
+            --text-white: #f8f9fa;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-white);
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 2px solid var(--card-bg);
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            margin: 0;
+        }
+
+        header p {
+            opacity: 0.8;
+            font-size: 1.1rem;
+        }
+
+        /* حاوية الإعلانات (الشبكة) */
+        .ads-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* تصميم بطاقة الإعلان */
+        .ad-card {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .ad-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent-color);
+        }
+
+        .ad-image {
+            width: 100%;
+            height: 200px;
+            background-color: #334155;
+            object-fit: cover;
+        }
+
+        .ad-content {
+            padding: 20px;
+        }
+
+        .ad-title {
+            font-size: 1.4rem;
+            color: var(--accent-color);
+            margin: 0 0 10px 0;
+        }
+
+        .ad-description {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            height: 60px;
+            overflow: hidden;
+        }
+
+        .ad-price {
+            font-weight: bold;
+            color: #10b981; /* لون أخضر للأسعار */
+            font-size: 1.2rem;
+            display: block;
+            margin-bottom: 15px;
+        }
+
+        .contact-btn {
+            display: block;
+            text-align: center;
+            background-color: var(--accent-color);
+            color: var(--bg-dark);
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: opacity 0.3s;
+        }
+
+        .contact-btn:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 20px;
+            font-size: 0.9rem;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>لوحة إعلانات أمان ✨</h1>
+        <p>اكتشف أحدث العروض والخدمات الحصرية</p>
+    </header>
+
+    <div class="ads-container">
+        
+        <div class="ad-card">
+            <img src="ad1.jpg" alt="عنوان الإعلان" class="ad-image">
+            <div class="ad-content">
+                <h2 class="ad-title">إعلان تجريبي رقم 1</h2>
+                <p class="ad-description">هنا تضع وصفاً مختصراً للمنتج أو الخدمة التي تريد الإعلان عنها للناس.</p>
+                <span class="ad-price">50 TND</span>
+                <a href="https://wa.me/216XXXXXXXX" class="contact-btn">تواصل الآن 📞</a>
+            </div>
+        </div>
+        <div class="ad-card">
+            <img src="ad2.jpg" alt="عنوان الإعلان" class="ad-image">
+            <div class="ad-content">
+                <h2 class="ad-title">خدمة صيانة حواسيب</h2>
+                <p class="ad-description">صيانة سريعة واحترافية لجميع أنواع الحواسيب المحمولة في مدينة مطماطة.</p>
+                <span class="ad-price">حسب الخدمة</span>
+                <a href="#" class="contact-btn">اطلب الخدمة</a>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        جميع الحقوق محفوظة لأمان &copy; 2026 | للإعلان تواصل معنا
+    </footer>
+
+</body>
+</html>
